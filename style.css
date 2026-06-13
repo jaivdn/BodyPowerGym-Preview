@@ -1,0 +1,382 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,.8);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+color:#ff1e1e;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+}
+
+.hero{
+height:100vh;
+background:url('gym-bg.jpg') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.7);
+}
+
+.hero-content{
+position:relative;
+text-align:center;
+z-index:10;
+}
+
+.hero h1{
+font-size:70px;
+color:#ff2020;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+.btn{
+background:#ff2020;
+padding:15px 35px;
+text-decoration:none;
+color:white;
+border-radius:50px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:80px 20px;
+}
+
+.box{
+text-align:center;
+}
+
+.box h2{
+color:#ff2020;
+font-size:45px;
+}
+
+.plans{
+padding:100px 10%;
+text-align:center;
+}
+
+.plan-container{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.plan{
+background:#181818;
+padding:30px;
+border-radius:20px;
+width:300px;
+}
+
+.premium{
+border:2px solid #ff2020;
+transform:scale(1.05);
+}
+
+.price{
+font-size:40px;
+margin:20px 0;
+color:#ff2020;
+}
+
+.plan ul{
+list-style:none;
+}
+
+.plan li{
+padding:10px;
+}
+
+.trainers{
+padding:100px 10%;
+text-align:center;
+}
+
+.trainer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.trainer img{
+width:100%;
+border-radius:20px;
+}
+
+.bmi{
+padding:100px 10%;
+text-align:center;
+}
+
+.bmi input{
+width:300px;
+padding:15px;
+margin:10px;
+border:none;
+border-radius:10px;
+}
+
+.bmi button{
+padding:15px 30px;
+background:#ff2020;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+.gallery{
+padding:100px 10%;
+text-align:center;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:0.4s ease;
+    cursor:pointer;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+}
+
+.testimonial{
+padding:100px 10%;
+text-align:center;
+}
+
+.review{
+background:#181818;
+padding:30px;
+border-radius:20px;
+max-width:600px;
+margin:auto;
+}
+
+.contact{
+padding:100px 10%;
+text-align:center;
+}
+
+.contact form{
+max-width:600px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+
+.contact button{
+padding:15px 30px;
+background:#ff2020;
+border:none;
+color:white;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.stats{
+flex-direction:column;
+}
+
+nav{
+display:none;
+}
+
+}
+
+.trainer{
+    background: #181818;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.trainer:hover{
+    transform: translateY(-10px);
+}
+
+.trainer img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.trainer h3{
+    margin-top: 15px;
+}
+
+.trainer p{
+    padding-bottom: 20px;
+    color: #ccc;
+}
+
+.trainer-grid{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.trainer{
+    width:320px;
+    background:#181818;
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    transition:0.4s;
+}
+
+.trainer:hover{
+    transform:translateY(-10px);
+}
+
+.trainer img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    display:block;
+}
+
+/* Click Animation */
+.click-effect{
+    animation: clickPop .3s ease;
+}
+
+@keyframes clickPop{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(0.9);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* Buttons */
+button,
+.btn,
+nav a,
+.whatsapp{
+    transition:all .3s ease;
+}
+
+button:hover,
+.btn:hover,
+.whatsapp:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 20px rgba(255,30,30,.6);
+}
+
+/* Navigation */
+nav a:hover{
+    color:#ff2020;
+}
+
+/* Gallery */
+.gallery-grid img{
+    transition:.4s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+/* Trainer Cards */
+.trainer:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,30,30,.4);
+}
+
+/* Plan Cards */
+.plan:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(255,30,30,.5);
+}
+
+/* Stats Boxes */
+.box:hover{
+    transform:scale(1.08);
+    transition:.4s;
+}

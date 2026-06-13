@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BodyPower Gym | Nizampur</title>
+
+        <link rel="stylesheet" href="style.css">
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+            rel="stylesheet">
+
+        <script src="https://kit.fontawesome.com/your-kit.js"
+            crossorigin="anonymous"></script>
+    </head>
+    <body>
+
+        <header>
+            <div class="logo">BODYPOWER GYM</div>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#plans">Plans</a>
+                <a href="#trainers">Trainers</a>
+                <a href="#bmi">BMI</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <section class="hero" id="home">
+            <div class="overlay"></div>
+
+            <div class="hero-content">
+                <h1>TRANSFORM YOUR BODY</h1>
+
+                <p>
+                    Premium Fitness Training in Nizampur
+                </p>
+
+                <a href="#plans" class="btn">
+                    Join Today
+                </a>
+            </div>
+        </section>
+
+        <section class="stats">
+
+            <div class="box">
+                <h2>500+</h2>
+                <p>Members</p>
+            </div>
+
+            <div class="box">
+                <h2>10+</h2>
+                <p>Trainers</p>
+            </div>
+
+            <div class="box">
+                <h2>5 Years</h2>
+                <p>Experience</p>
+            </div>
+
+        </section>
+
+        <section id="plans" class="plans">
+
+            <h2>Membership Plans</h2>
+
+            <div class="plan-container">
+
+                <div class="plan">
+                    <h3>Monthly</h3>
+                    <p class="price">₹999</p>
+                    <ul>
+                        <li>Gym Access</li>
+                        <li>Locker Facility</li>
+                        <li>Cardio Area</li>
+                    </ul>
+                </div>
+
+                <div class="plan premium">
+                    <h3>Premium</h3>
+                    <p class="price">₹2499</p>
+                    <ul>
+                        <li>Personal Training</li>
+                        <li>Diet Guidance</li>
+                        <li>Locker Facility</li>
+                    </ul>
+                </div>
+
+                <div class="plan">
+                    <h3>Yearly</h3>
+                    <p class="price">₹9999</p>
+                    <ul>
+                        <li>Unlimited Access</li>
+                        <li>All Facilities</li>
+                        <li>Priority Support</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="trainers" class="trainers">
+
+            <h2>Expert Trainers</h2>
+
+            <div class="trainer-grid">
+
+                <div class="trainer">
+                    <img src="t1.png">
+                    <h3>Vikash Tomar</h3>
+                    <p>Strength Coach</p>
+                </div>
+
+            </section>
+
+            <section id="bmi" class="bmi">
+
+                <h2>BMI Calculator</h2>
+
+                <input type="number" id="height" placeholder="Height (cm)">
+                <input type="number" id="weight" placeholder="Weight (kg)">
+
+                <button onclick="calculateBMI()">
+                    Calculate
+                </button>
+
+                <h3 id="result"></h3>
+
+            </section>
+
+            <section class="gallery">
+
+                <h2>Gym Gallery</h2>
+
+                <div class="gallery-grid">
+
+                    <img src="images/gym1.png">
+                    <img src="images/gym2.png">
+                    <img src="images/gym3.png">
+                    <img src="images/gym4.png">
+
+                </div>
+
+            </section>
+
+            <section class="testimonial">
+
+                <h2>What Members Say</h2>
+
+                <div class="review">
+                    ⭐⭐⭐⭐⭐
+                    <p>
+                        Best gym in Nizampur. Amazing trainers and equipment.
+                    </p>
+                </div>
+
+            </section>
+
+            <section id="contact" class="contact">
+
+                <h2>Contact Us</h2>
+
+                <form>
+
+                    <input type="text" placeholder="Your Name">
+
+                    <input type="email" placeholder="Your Email">
+
+                    <textarea placeholder="Message"></textarea>
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </section>
+
+            <a class="whatsapp"
+                href="https://wa.me/91XXXXXXXXXX">
+                WhatsApp
+            </a>
+
+            <script src="script.js"></script>
+
+        </body>
+    </html>
